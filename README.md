@@ -70,6 +70,7 @@ A curated list of [awesome](https://github.com/topics/awesome) mpv resources.
 - [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player) ([website](http://www.rjno1.com/mpv-easy-player/)) - mpv extended with custom GUI, scripts, and configuration.
 - [MMP: Minimalist Media Player](https://github.com/BazzaCuda/MinimalistMediaPlayerX) ([website](https://minimalistmediaplayer.com)) - Player/Manager/Editor for audio and video, and Viewer/Manager for images/thumbnails; maintained, based on 64-bit Delphi Pascal.
 - [C-Play](https://github.com/c-toolbox/C-Play) ([website](https://c-toolbox.github.io/C-Play/)) - Cluster media player for video playback and presentations in immersive environments.
+- [Tessera Wall](https://github.com/jdotcollins/tessera-wall) - Full-screen video-wall player that plays multiple local files or yt-dlp streams at once, enlarging and unmuting the hovered tile, based on Python/Tkinter.
 - [mpv-hero](https://github.com/stax76/mpv-hero) - Stale, mpv extended with GUI scripts and GUI tools.
 - [mpv.net](https://github.com/mpvnet-player/mpv.net) - Unmaintained, based on C#/WinForms/WPF.
 
@@ -542,6 +543,7 @@ into popular sections, like Subtitles etc.
 - [mpv360](https://github.com/kasper93/mpv360) - Interactive 360° Video Viewer. With full camera control through mouse and keyboard inputs.
 - [display-plugin](https://github.com/dyphire/mpv-display-plugin) - More display properties for mpv, support toggle Windows HDR.
 - [Fast Catmull-Rom](https://github.com/garamond13/Fast-Catmull-Rom) - Fast Catmull-Rom approximation using 5 samples by omitting corners.
+- [hookdial](https://github.com/jdotcollins/mpv-hookdial) - On-screen sliders for tunable values in user shaders (`//!PARAM` and numeric `#defines`), applied live with per-shader presets, a shader picker, and hot reload on save.
 
 ## Image
 
