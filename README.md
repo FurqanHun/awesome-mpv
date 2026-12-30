@@ -356,6 +356,7 @@ into popular sections, like Subtitles etc.
 - [autosub](https://github.com/davidde/mpv-autosub) - Automatic subtitle downloading.
 - [sub-select](https://github.com/CogentRedTester/mpv-sub-select) - Advanced conditional subtitle track selector.
 - [autosubsync](https://github.com/Ajatt-Tools/autosubsync-mpv) - Automatic subtitle synchronization script.
+- [sublatch](https://github.com/Bomatoo/sublatch) - Fetch subtitles (`subliminal` + SubDL fallback) and auto-sync them to audio via `ffsubsync` with non-blocking `Alt+s` / `Alt+r` hotkeys and a live elapsed-time OSD overlay.
 - [intersubs](https://github.com/abdnh/intersubs) - Interactive subtitles.
 - [sub-transition](https://github.com/Ajatt-Tools/sub-transition) - Speed up the video if no subtitles are visible.
 - [sub](https://github.com/yassin-l/submpv) - Python script to automate downloading and loading subtitle from subscence.
